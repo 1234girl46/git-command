@@ -1,2 +1,2 @@
 # git-command
-learing git
+learing git<br>auhtor-jainisha
